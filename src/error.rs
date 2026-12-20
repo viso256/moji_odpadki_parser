@@ -1,4 +1,5 @@
 use thiserror::Error;
+use alloc::string::String;
 
 #[derive(Error, Debug)]
 pub enum ParsingError {

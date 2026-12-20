@@ -1,3 +1,6 @@
+#![no_std]
+extern crate alloc;
+
 pub mod calendar;
 pub mod search;
 pub mod error;

@@ -1,4 +1,5 @@
 use crate::error::*;
+use alloc::{format, string::String, vec::Vec};
 
 pub const API_URL: &str = "https://www.mojiodpadki.si/urniki/urniki-odvoza-odpadkov";
 
@@ -37,7 +38,7 @@ pub enum Month {
 impl TryFrom<&str> for Month {
     type Error = ParsingError;
 
-    fn try_from(value: &str) -> std::result::Result<Month, Self::Error> {
+    fn try_from(value: &str) -> core::result::Result<Month, Self::Error> {
         use Month::*;
         Ok(match value {
             "JANUAR" => Jan,
